@@ -2,7 +2,7 @@
 
 > *"What I cannot create, I do not understand."* — Richard Feynman
 
-Software engineer at **Tencent · WeChat Pay (WXG)**. I'm passionate about **programming languages, virtual machines, compilers, systems performance**, and lately **LLM agent runtimes** (JIT tool harnesses, session compaction, and multi-agent collaboration).
+Software engineer at **Tencent · WXG**. I'm passionate about **programming languages, virtual machines, compilers, systems performance**, and lately **LLM agent runtimes** (JIT tool harnesses, session compaction, and multi-agent collaboration).
 
 🌐 **Personal Website, Full Bio, Articles (120+) & Slides**: **[chang-lehung.github.io](https://chang-lehung.github.io/)** · [About](https://chang-lehung.github.io/about/) · [Slides](https://chang-lehung.github.io/slides/)
 
