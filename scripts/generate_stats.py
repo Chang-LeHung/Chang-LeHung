@@ -225,11 +225,11 @@ def render_stats_svg(
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="GitHub Stats">
   <title>GitHub Stats</title>
   <defs>
-    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f7b2a6"/>
-      <stop offset="35%" stop-color="#f9dc9c"/>
-      <stop offset="70%" stop-color="#f8f4a6"/>
-      <stop offset="100%" stop-color="#b5f4b8"/>
+    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC6C6C"/>
+      <stop offset="33%" stop-color="#FFD479"/>
+      <stop offset="66%" stop-color="#FFFC79"/>
+      <stop offset="100%" stop-color="#73FA79"/>
     </linearGradient>
   </defs>
   <style>
@@ -253,7 +253,7 @@ def render_stats_svg(
       letter-spacing: 0.4px;
     }}
   </style>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" fill="url(#statsBg)" stroke="rgba(31,35,40,0.12)"/>
+  <rect x="0" y="0" width="{width}" height="{height}" rx="6" fill="url(#statsBg)"/>
 {chr(10).join(row_svg)}
   <g>
     <circle cx="{cx}" cy="{cy}" r="{r}" fill="rgba(255,255,255,0.45)" stroke="rgba(31,35,40,0.14)" stroke-width="5.5"/>
@@ -315,10 +315,10 @@ def render_top_langs_svg(
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Top Languages">
   <title>Top Languages</title>
   <defs>
-    <linearGradient id="langsBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#b5f4b8"/>
-      <stop offset="50%" stop-color="#b4f5fb"/>
-      <stop offset="100%" stop-color="#dfbbfb"/>
+    <linearGradient id="langsBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#73FA79"/>
+      <stop offset="50%" stop-color="#73FDFF"/>
+      <stop offset="100%" stop-color="#D783FF"/>
     </linearGradient>
     <clipPath id="barClip">
       <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5"/>
@@ -335,7 +335,7 @@ def render_top_langs_svg(
       font-variant-numeric: tabular-nums;
     }}
   </style>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" fill="url(#langsBg)" stroke="rgba(31,35,40,0.12)"/>
+  <rect x="0" y="0" width="{width}" height="{height}" rx="6" fill="url(#langsBg)"/>
   <g clip-path="url(#barClip)">
     <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" fill="rgba(255,255,255,0.5)"/>
 {chr(10).join(bar_segments)}

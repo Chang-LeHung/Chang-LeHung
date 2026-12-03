@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="430" height="160" viewBox="0 0 430 160" role="img" aria-label="GitHub Stats">
   <title>GitHub Stats</title>
   <defs>
-    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f7b2a6"/>
-      <stop offset="35%" stop-color="#f9dc9c"/>
-      <stop offset="70%" stop-color="#f8f4a6"/>
-      <stop offset="100%" stop-color="#b5f4b8"/>
+    <linearGradient id="statsBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC6C6C"/>
+      <stop offset="33%" stop-color="#FFD479"/>
+      <stop offset="66%" stop-color="#FFFC79"/>
+      <stop offset="100%" stop-color="#73FA79"/>
     </linearGradient>
   </defs>
   <style>
@@ -29,7 +29,7 @@
       letter-spacing: 0.4px;
     }
   </style>
-  <rect x="0.5" y="0.5" width="429" height="159" rx="8" fill="url(#statsBg)" stroke="rgba(31,35,40,0.12)"/>
+  <rect x="0" y="0" width="430" height="160" rx="6" fill="url(#statsBg)"/>
   <g transform="translate(22, 20)">
     <svg width="15" height="15" viewBox="0 0 16 16" fill="#24292f" opacity="0.88">
       <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
@@ -42,7 +42,7 @@
       <path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z"/>
     </svg>
     <text x="23" y="12" class="label">Total Commits:</text>
-    <text x="242" y="12" text-anchor="end" class="value">6,706</text>
+    <text x="242" y="12" text-anchor="end" class="value">6,708</text>
   </g>
   <g transform="translate(22, 72)">
     <svg width="15" height="15" viewBox="0 0 16 16" fill="#24292f" opacity="0.88">

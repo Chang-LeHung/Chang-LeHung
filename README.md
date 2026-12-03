@@ -35,4 +35,4 @@ Software engineer at **Tencent · WXG**. I'm passionate about **programming lang
 
 ---
 
-<img align="" height="145px" src="./assets/stats.svg" alt="GitHub Stats" /> <img align="" height="145px" src="./assets/top-langs.svg" alt="Top Languages" />
+<img align="" height="145px" src="./assets/stats.svg" alt="GitHub Stats" /><img align="" height="145px" src="./assets/top-langs.svg" alt="Top Languages" />
