@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="160" viewBox="0 0 408 160" role="img" aria-label="Top Languages">
+  <title>Top Languages</title>
+  <defs>
+    <linearGradient id="langsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b5f4b8"/>
+      <stop offset="50%" stop-color="#b4f5fb"/>
+      <stop offset="100%" stop-color="#dfbbfb"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="22" y="22" width="364" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .lang-name {
+      font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: #1f2328;
+    }
+    .lang-pct {
+      font: 500 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      fill: #3d444d;
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="407" height="159" rx="8" fill="url(#langsBg)" stroke="rgba(31,35,40,0.12)"/>
+  <g clip-path="url(#barClip)">
+    <rect x="22" y="22" width="364" height="10" fill="rgba(255,255,255,0.5)"/>
+    <rect x="22.00" y="22" width="170.91" height="10" fill="#3572A5"/>
+    <rect x="192.91" y="22" width="147.53" height="10" fill="#DA5B0B"/>
+    <rect x="340.44" y="22" width="25.33" height="10" fill="#e34c26"/>
+    <rect x="365.77" y="22" width="8.07" height="10" fill="#555555"/>
+    <rect x="373.84" y="22" width="4.91" height="10" fill="#e4cc98"/>
+    <rect x="378.75" y="22" width="3.20" height="10" fill="#3178c6"/>
+    <rect x="381.95" y="22" width="2.16" height="10" fill="#f1e05a"/>
+    <rect x="384.11" y="22" width="1.89" height="10" fill="#3D6117"/>
+  </g>
+  <rect x="22" y="22" width="364" height="10" rx="5" fill="none" stroke="rgba(31,35,40,0.12)"/>
+  <g transform="translate(22, 58)">
+    <circle cx="5" cy="-4" r="4.5" fill="#3572A5" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
+    <text x="15" y="0" class="lang-name">Python</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">47.0%</text>
+  </g>
+  <g transform="translate(214, 58)">
+    <circle cx="5" cy="-4" r="4.5" fill="#DA5B0B" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
+    <text x="15" y="0" class="lang-name">Jupyter Notebook</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">40.5%</text>
+  </g>
+  <g transform="translate(22, 84)">
+    <circle cx="5" cy="-4" r="4.5" fill="#e34c26" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
+    <text x="15" y="0" class="lang-name">HTML</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">7.0%</text>
+  </g>
+  <g transform="translate(214, 84)">
+    <circle cx="5" cy="-4" r="4.5" fill="#555555" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
+    <text x="15" y="0" class="lang-name">C</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">2.2%</text>
+  </g>
+  <g transform="translate(22, 110)">
+    <circle cx="5" cy="-4" r="4.5" fill="#e4cc98" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
+    <text x="15" y="0" class="lang-name">Tcl</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">1.4%</text>
+  </g>
+  <g transform="translate(214, 110)">
+    <circle cx="5" cy="-4" r="4.5" fill="#3178c6" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
+    <text x="15" y="0" class="lang-name">TypeScript</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">0.9%</text>
+  </g>
+  <g transform="translate(22, 136)">
+    <circle cx="5" cy="-4" r="4.5" fill="#f1e05a" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
+    <text x="15" y="0" class="lang-name">JavaScript</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">0.6%</text>
+  </g>
+  <g transform="translate(214, 136)">
+    <circle cx="5" cy="-4" r="4.5" fill="#3D6117" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
+    <text x="15" y="0" class="lang-name">TeX</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">0.5%</text>
+  </g>
+</svg>
