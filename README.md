@@ -8,6 +8,8 @@ Software engineer at **Tencent · WXG**. I'm passionate about **programming lang
 
 ### 🔥 News
 
+- **2026.12.03** — Released **[bellpress v0.4.11](https://github.com/Chang-LeHung/bellpress/tree/v0.4.11)**: static site & reveal.js slides generator with per-slide auto-fit, Markdown font controls, embedded slide transitions, and self-hosted WebFont preloading.
+- **2026.12.02** — Released **[ZettCode v0.5.4](https://github.com/Chang-LeHung/zettcode/releases/tag/v0.5.4)**: terminal coding agent built on a JIT harness, with a redesigned pixel-art welcome TUI and smoother transcript folding.
 - **2025.06.27** — 牛马预备选手 → 🐮🐎!
 
 ### 🤖 Agents & Knowledge Tools
