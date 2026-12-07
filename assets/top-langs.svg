@@ -24,11 +24,11 @@
   <rect x="0" y="0" width="408" height="160" rx="6" fill="url(#langsBg)"/>
   <g clip-path="url(#barClip)">
     <rect x="22" y="22" width="364" height="10" fill="rgba(255,255,255,0.5)"/>
-    <rect x="22.00" y="22" width="113.03" height="10" fill="#DA5B0B"/>
-    <rect x="135.03" y="22" width="103.74" height="10" fill="#e34c26"/>
-    <rect x="238.77" y="22" width="87.68" height="10" fill="#3572A5"/>
-    <rect x="326.45" y="22" width="23.82" height="10" fill="#555555"/>
-    <rect x="350.26" y="22" width="13.22" height="10" fill="#3178c6"/>
+    <rect x="22.00" y="22" width="113.01" height="10" fill="#DA5B0B"/>
+    <rect x="135.01" y="22" width="103.73" height="10" fill="#e34c26"/>
+    <rect x="238.73" y="22" width="87.72" height="10" fill="#3572A5"/>
+    <rect x="326.46" y="22" width="23.81" height="10" fill="#555555"/>
+    <rect x="350.27" y="22" width="13.22" height="10" fill="#3178c6"/>
     <rect x="363.49" y="22" width="8.74" height="10" fill="#f1e05a"/>
     <rect x="372.23" y="22" width="6.91" height="10" fill="#41b883"/>
     <rect x="379.14" y="22" width="6.86" height="10" fill="#4d41b1"/>
@@ -37,7 +37,7 @@
   <g transform="translate(22, 58)">
     <circle cx="5" cy="-4" r="4.5" fill="#DA5B0B" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
     <text x="15" y="0" class="lang-name">Jupyter Notebook</text>
-    <text x="172" y="0" text-anchor="end" class="lang-pct">31.1%</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">31.0%</text>
   </g>
   <g transform="translate(214, 58)">
     <circle cx="5" cy="-4" r="4.5" fill="#e34c26" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
