@@ -24,14 +24,14 @@
   <rect x="0" y="0" width="408" height="160" rx="6" fill="url(#langsBg)"/>
   <g clip-path="url(#barClip)">
     <rect x="22" y="22" width="364" height="10" fill="rgba(255,255,255,0.5)"/>
-    <rect x="22.00" y="22" width="111.13" height="10" fill="#DA5B0B"/>
-    <rect x="133.13" y="22" width="106.90" height="10" fill="#e34c26"/>
-    <rect x="240.04" y="22" width="87.38" height="10" fill="#3572A5"/>
-    <rect x="327.42" y="22" width="23.42" height="10" fill="#555555"/>
-    <rect x="350.84" y="22" width="13.01" height="10" fill="#3178c6"/>
-    <rect x="363.85" y="22" width="8.60" height="10" fill="#f1e05a"/>
-    <rect x="372.45" y="22" width="6.81" height="10" fill="#41b883"/>
-    <rect x="379.25" y="22" width="6.75" height="10" fill="#4d41b1"/>
+    <rect x="22.00" y="22" width="110.92" height="10" fill="#DA5B0B"/>
+    <rect x="132.92" y="22" width="106.70" height="10" fill="#e34c26"/>
+    <rect x="239.61" y="22" width="87.92" height="10" fill="#3572A5"/>
+    <rect x="327.53" y="22" width="23.37" height="10" fill="#555555"/>
+    <rect x="350.91" y="22" width="12.99" height="10" fill="#3178c6"/>
+    <rect x="363.89" y="22" width="8.58" height="10" fill="#f1e05a"/>
+    <rect x="372.47" y="22" width="6.79" height="10" fill="#41b883"/>
+    <rect x="379.27" y="22" width="6.73" height="10" fill="#4d41b1"/>
   </g>
   <rect x="22" y="22" width="364" height="10" rx="5" fill="none" stroke="rgba(31,35,40,0.12)"/>
   <g transform="translate(22, 58)">
@@ -42,12 +42,12 @@
   <g transform="translate(214, 58)">
     <circle cx="5" cy="-4" r="4.5" fill="#e34c26" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
     <text x="15" y="0" class="lang-name">HTML</text>
-    <text x="172" y="0" text-anchor="end" class="lang-pct">29.4%</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">29.3%</text>
   </g>
   <g transform="translate(22, 84)">
     <circle cx="5" cy="-4" r="4.5" fill="#3572A5" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
     <text x="15" y="0" class="lang-name">Python</text>
-    <text x="172" y="0" text-anchor="end" class="lang-pct">24.0%</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">24.2%</text>
   </g>
   <g transform="translate(214, 84)">
     <circle cx="5" cy="-4" r="4.5" fill="#555555" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
