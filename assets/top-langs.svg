@@ -24,20 +24,20 @@
   <rect x="0" y="0" width="408" height="160" rx="6" fill="url(#langsBg)"/>
   <g clip-path="url(#barClip)">
     <rect x="22" y="22" width="364" height="10" fill="rgba(255,255,255,0.5)"/>
-    <rect x="22.00" y="22" width="107.63" height="10" fill="#DA5B0B"/>
-    <rect x="129.63" y="22" width="103.54" height="10" fill="#e34c26"/>
-    <rect x="233.17" y="22" width="96.08" height="10" fill="#3572A5"/>
-    <rect x="329.25" y="22" width="22.68" height="10" fill="#555555"/>
-    <rect x="351.93" y="22" width="12.62" height="10" fill="#3178c6"/>
-    <rect x="364.55" y="22" width="8.33" height="10" fill="#f1e05a"/>
-    <rect x="372.87" y="22" width="6.59" height="10" fill="#41b883"/>
+    <rect x="22.00" y="22" width="107.55" height="10" fill="#DA5B0B"/>
+    <rect x="129.55" y="22" width="103.46" height="10" fill="#e34c26"/>
+    <rect x="233.01" y="22" width="96.28" height="10" fill="#3572A5"/>
+    <rect x="329.29" y="22" width="22.66" height="10" fill="#555555"/>
+    <rect x="351.95" y="22" width="12.61" height="10" fill="#3178c6"/>
+    <rect x="364.56" y="22" width="8.32" height="10" fill="#f1e05a"/>
+    <rect x="372.88" y="22" width="6.59" height="10" fill="#41b883"/>
     <rect x="379.47" y="22" width="6.53" height="10" fill="#4d41b1"/>
   </g>
   <rect x="22" y="22" width="364" height="10" rx="5" fill="none" stroke="rgba(31,35,40,0.12)"/>
   <g transform="translate(22, 58)">
     <circle cx="5" cy="-4" r="4.5" fill="#DA5B0B" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
     <text x="15" y="0" class="lang-name">Jupyter Notebook</text>
-    <text x="172" y="0" text-anchor="end" class="lang-pct">29.6%</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">29.5%</text>
   </g>
   <g transform="translate(214, 58)">
     <circle cx="5" cy="-4" r="4.5" fill="#e34c26" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
@@ -47,7 +47,7 @@
   <g transform="translate(22, 84)">
     <circle cx="5" cy="-4" r="4.5" fill="#3572A5" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
     <text x="15" y="0" class="lang-name">Python</text>
-    <text x="172" y="0" text-anchor="end" class="lang-pct">26.4%</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">26.5%</text>
   </g>
   <g transform="translate(214, 84)">
     <circle cx="5" cy="-4" r="4.5" fill="#555555" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
