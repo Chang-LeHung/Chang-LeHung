@@ -24,30 +24,30 @@
   <rect x="0" y="0" width="408" height="160" rx="6" fill="url(#langsBg)"/>
   <g clip-path="url(#barClip)">
     <rect x="22" y="22" width="364" height="10" fill="rgba(255,255,255,0.5)"/>
-    <rect x="22.00" y="22" width="105.27" height="10" fill="#DA5B0B"/>
-    <rect x="127.27" y="22" width="101.95" height="10" fill="#3572A5"/>
-    <rect x="229.22" y="22" width="101.26" height="10" fill="#e34c26"/>
-    <rect x="330.48" y="22" width="22.18" height="10" fill="#555555"/>
-    <rect x="352.66" y="22" width="12.35" height="10" fill="#3178c6"/>
-    <rect x="365.02" y="22" width="8.14" height="10" fill="#f1e05a"/>
-    <rect x="373.16" y="22" width="6.45" height="10" fill="#41b883"/>
-    <rect x="379.61" y="22" width="6.39" height="10" fill="#4d41b1"/>
+    <rect x="22.00" y="22" width="104.81" height="10" fill="#DA5B0B"/>
+    <rect x="126.81" y="22" width="103.10" height="10" fill="#3572A5"/>
+    <rect x="229.91" y="22" width="100.82" height="10" fill="#e34c26"/>
+    <rect x="330.73" y="22" width="22.08" height="10" fill="#555555"/>
+    <rect x="352.81" y="22" width="12.30" height="10" fill="#3178c6"/>
+    <rect x="365.11" y="22" width="8.11" height="10" fill="#f1e05a"/>
+    <rect x="373.22" y="22" width="6.42" height="10" fill="#41b883"/>
+    <rect x="379.64" y="22" width="6.36" height="10" fill="#4d41b1"/>
   </g>
   <rect x="22" y="22" width="364" height="10" rx="5" fill="none" stroke="rgba(31,35,40,0.12)"/>
   <g transform="translate(22, 58)">
     <circle cx="5" cy="-4" r="4.5" fill="#DA5B0B" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
     <text x="15" y="0" class="lang-name">Jupyter Notebook</text>
-    <text x="172" y="0" text-anchor="end" class="lang-pct">28.9%</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">28.8%</text>
   </g>
   <g transform="translate(214, 58)">
     <circle cx="5" cy="-4" r="4.5" fill="#3572A5" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
     <text x="15" y="0" class="lang-name">Python</text>
-    <text x="172" y="0" text-anchor="end" class="lang-pct">28.0%</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">28.3%</text>
   </g>
   <g transform="translate(22, 84)">
     <circle cx="5" cy="-4" r="4.5" fill="#e34c26" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
     <text x="15" y="0" class="lang-name">HTML</text>
-    <text x="172" y="0" text-anchor="end" class="lang-pct">27.8%</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">27.7%</text>
   </g>
   <g transform="translate(214, 84)">
     <circle cx="5" cy="-4" r="4.5" fill="#555555" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
@@ -72,6 +72,6 @@
   <g transform="translate(214, 136)">
     <circle cx="5" cy="-4" r="4.5" fill="#4d41b1" stroke="rgba(31,35,40,0.2)" stroke-width="0.7"/>
     <text x="15" y="0" class="lang-name">Fortran</text>
-    <text x="172" y="0" text-anchor="end" class="lang-pct">1.8%</text>
+    <text x="172" y="0" text-anchor="end" class="lang-pct">1.7%</text>
   </g>
 </svg>
