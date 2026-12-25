@@ -24,13 +24,13 @@
   <rect x="0" y="0" width="408" height="160" rx="6" fill="url(#langsBg)"/>
   <g clip-path="url(#barClip)">
     <rect x="22" y="22" width="364" height="10" fill="rgba(255,255,255,0.5)"/>
-    <rect x="22.00" y="22" width="107.33" height="10" fill="#3572A5"/>
-    <rect x="129.33" y="22" width="103.11" height="10" fill="#DA5B0B"/>
-    <rect x="232.43" y="22" width="99.18" height="10" fill="#e34c26"/>
-    <rect x="331.62" y="22" width="21.73" height="10" fill="#555555"/>
-    <rect x="353.34" y="22" width="12.11" height="10" fill="#3178c6"/>
-    <rect x="365.45" y="22" width="7.98" height="10" fill="#f1e05a"/>
-    <rect x="373.42" y="22" width="6.32" height="10" fill="#41b883"/>
+    <rect x="22.00" y="22" width="107.49" height="10" fill="#3572A5"/>
+    <rect x="129.49" y="22" width="103.04" height="10" fill="#DA5B0B"/>
+    <rect x="232.53" y="22" width="99.12" height="10" fill="#e34c26"/>
+    <rect x="331.65" y="22" width="21.71" height="10" fill="#555555"/>
+    <rect x="353.36" y="22" width="12.10" height="10" fill="#3178c6"/>
+    <rect x="365.46" y="22" width="7.97" height="10" fill="#f1e05a"/>
+    <rect x="373.43" y="22" width="6.31" height="10" fill="#41b883"/>
     <rect x="379.74" y="22" width="6.26" height="10" fill="#4d41b1"/>
   </g>
   <rect x="22" y="22" width="364" height="10" rx="5" fill="none" stroke="rgba(31,35,40,0.12)"/>
